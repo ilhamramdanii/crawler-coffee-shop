@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.local
+.turbo
+*.log
+
+.DS_Store
+apps/*/.env
+packages/*/.env
+*.js.map
+*.d.ts.map
+packages/database/src/*.js
+packages/database/src/*.d.ts
